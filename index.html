@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Pablo Montes D. | Software & Cloud Architect | DevOps</title>
+<title>Juan Pablo Montes | Cloud & Software Architect | DevOps (AWS, Terraform, Spring)</title> 
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="resources/jpmd.png">    
+    <link rel="apple-touch-icon" sizes="180x180" href="resources/jpmd.png">
+    <link rel="shortcut icon" href="resources/logo.ico" type="image/x-icon">
+
+    <!-- Carga de Tailwind CSS -->     
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente Inter (Profesionalismo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f5f5f5; /* Gris Claro / Fondo General */
+        }
+        /* Definición de colores principales de la marca */
+        .color-primary-dark { background-color: #1A2D40; color: #EAEAEA; } /* Azul Profundo */
+        .color-accent { background-color: #00CED1; } /* Cian Eléctrico */
+        .text-accent { color: #00CED1; }
+        .hover-accent:hover { background-color: #00B0B3; } /* Tono más oscuro al pasar el ratón */
+    </style>
+</head>
+<body class="text-gray-900">
+
+    <!-- Navbar Fijo (Azul Profundo) -->
+    <nav class="sticky top-0 z-50 color-primary-dark shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- NUEVO CAMBIO SOLICITADO: Iconos de contacto en lugar de logo/texto de marca -->
+                <div class="flex items-center space-x-4">
+                    
+                    <!-- Icono de Email (utiliza un SVG genérico para correo) -->
+                    <a href="mailto:jpmontesd@gmail.com" class="text-white hover:text-cyan-400 transition duration-200" aria-label="Enviar Correo a Juan Pablo">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"></path></svg>
+                    </a>
+                    
+                    <!-- Icono de GitHub -->
+                    <a href="https://github.com/jpmontes" target="_blank" class="text-white hover:text-cyan-400 transition duration-200" aria-label="Perfil de GitHub">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.087-.744.084-.69.084-.69 1.205.086 1.838 1.237 1.838 1.237 1.07 1.835 2.795 1.305 3.49.998.107-.775.419-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.468-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.003.404 2.293-1.552 3.3-1.23 3.3-1.23.653 1.652.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.923.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 22.091 24 17.592 24 12 24 5.373 18.627 0 12 0z"/></svg>
+                    </a>
+
+                    <!-- Icono de LinkedIn (utiliza un SVG genérico para LinkedIn) -->
+                    <a href="https://www.linkedin.com/in/juan-pablo-montes-dominguez/" target="_blank" class="text-white hover:text-cyan-400 transition duration-200" aria-label="Perfil de LinkedIn">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.366-4-3.262-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                </div>
+                
+                <!-- Enlaces de navegación (sin cambios) -->
+                <div class="flex space-x-4">
+                    <a href="#sobre-mi" class="text-white hover:text-cyan-400 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Sobre Mí</a>
+                    <a href="#portfolio" class="text-white hover:text-cyan-400 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Trabajos Clave</a>
+                    <a href="#proyectos" class="text-white hover:text-cyan-400 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Proyectos Personales</a>
+                    <a href="#contacto" class="text-white hover:text-cyan-400 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Sección Hero (Cabecera de Alto Impacto) -->
+    <header id="inicio" class="color-primary-dark pt-16 pb-24 lg:pt-24 lg:pb-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex lg:items-center lg:justify-between">
+                <!-- Contenido Principal (Texto) -->
+                <div class="lg:w-7/12">
+                    <!-- Título H1 ajustado a una sola línea y tamaño reducido -->
+                    <h1 class="text-4xl lg:text-6xl font-extrabold leading-tight text-white mb-4">
+                        <span class="text-cyan-400">Software & Cloud Architect</span>
+                    </h1>
+                    <!-- Propuesta de Valor ajustada en texto y tamaño de fuente -->
+                    <p class="text-lg lg:text-xl text-gray-300 mb-8 max-w-xl">
+                        Más de 18 años transformando y modernizando sistemas hacia <strong class="font-bold text-white">arquitecturas distribuidas, escalables y eficientes</strong>.
+                    </p>
+                    <!-- CTA principal con el color de acento -->
+                    <a href="#portfolio" class="inline-block py-3 px-8 text-lg font-bold rounded-full color-accent text-gray-900 shadow-xl transition duration-300 hover-accent">
+                        Ver Trabajos Destacados →
+                    </a>
+                </div>
+
+                <!-- Placeholder para la Foto Personal -->
+                <div class="lg:w-4/12 mt-10 lg:mt-0 flex justify-center lg:justify-end">
+                    <!-- Este es el espacio para tu foto. Usamos un círculo grande y borde de acento. -->
+                    <!-- Aquí se ha insertado tu logo con clases similares al placeholder original. -->
+                    <div class="w-64 h-64 lg:w-80 lg:h-80 bg-gray-700 rounded-full border-4 border-cyan-400 flex items-center justify-center shadow-2xl overflow-hidden p-4">
+                        <img src="resources/jpmd.png" alt="Logo de Juan Pablo Montes Dom&iacute;nguez" title="Juan Pablo Montes Dom&iacute;nguez" class="w-full h-full object-cover rounded-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Sección Sobre Mí -->
+    <section id="sobre-mi" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold mb-12 text-center text-slate-800 border-b-4 border-cyan-500 inline-block pb-2">Sobre Juan Pablo Montes</h2>
+            
+            <div class="grid lg:grid-cols-3 gap-12 items-start">
+                
+                <!-- Columna de Habilidades y Certificaciones (Ficha Rápida) -->
+                <div class="lg:col-span-1 p-6 bg-gray-50 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-slate-800">Skills y Certificaciones</h3>
+                    <p class="text-sm font-medium text-cyan-600 mb-4">La Arquitectura es Mi Idioma</p>
+                    
+                    <div class="space-y-4">
+                        <!-- Habilidades Clave -->
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-slate-800 text-white text-xs font-semibold px-3 py-1 rounded-full">Cloud Computing (AWS)</span>
+                            <span class="bg-slate-800 text-white text-xs font-semibold px-3 py-1 rounded-full">Microservicios</span>
+                            <span class="bg-slate-800 text-white text-xs font-semibold px-3 py-1 rounded-full">DevOps (CI/CD)</span>
+                            <span class="bg-slate-800 text-white text-xs font-semibold px-3 py-1 rounded-full">Terraform / IaC</span>
+                            <span class="bg-slate-800 text-white text-xs font-semibold px-3 py-1 rounded-full">Docker / Swarm</span>
+                            <span class="bg-slate-800 text-white text-xs font-semibold px-3 py-1 rounded-full">Observabilidad (Grafana, Prometheus)</span>
+                            <span class="bg-slate-800 text-white text-xs font-semibold px-3 py-1 rounded-full">Spring Boot / Java J2EE</span>
+                        </div>
+
+                        <!-- Certificaciones -->
+                        <div class="pt-4 border-t border-gray-200">
+                            <p class="text-lg font-bold text-slate-800 mb-2">Certificaciones</p>
+                            <ul class="text-sm space-y-1">
+                                <li class="font-medium text-cyan-700"><a href="https://www.credly.com/badges/6fe6f569-82e1-4703-973c-1818da81506d/linked_in_profile" target="_blank" class="hover:text-cyan-400 px-3 py-2 rounded-md text-sm font-medium transition duration-200">AWS Certified Cloud Practitioner</a></li>
+                                <li class="font-medium text-cyan-700"><a href="https://learn.microsoft.com/api/credentials/share/es-es/jpmontesd/C890CC9482861BBF?sharingId" target="_blank" class="hover:text-cyan-400 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Microsoft 365 Certified: Fundamentals</a></li>                                
+                                <li class="font-medium text-cyan-700"><a href="https://scrummanager.com/website/c/verify-cert.php?code=64e34b7f736e32.22190212" target="_blank" class="hover:text-cyan-400 px-3 py-2 rounded-md text-sm font-medium transition duration-200">Scrum Master Certified</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna de Resumen Detallado (Experiencia) -->
+                <div class="lg:col-span-2">
+                    <p class="text-lg leading-relaxed mb-6">
+                        Soy un <span class="font-bold text-cyan-600">Software & Cloud Architect</span> con una trayectoria de más de 18 años en el ciclo de vida completo del desarrollo de software. Mi enfoque principal es la <strong class="text-cyan-600">modernización de sistemas monolíticos</strong> y su migración exitosa hacia arquitecturas distribuidas y escalables.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-6">
+                        Mi experiencia abarca desde el liderazgo técnico y la mentoría de equipos hasta la definición de <strong class="text-cyan-600">patrones de arquitectura</strong> (Hexagonal, Microservicios) y la implementación de prácticas <span class="font-bold text-cyan-600">DevOps</span>. He impulsado la eficiencia reduciendo los tiempos de entrega en un 70% mediante la automatización de pipelines <span class="font-semibold text-cyan-600">CI/CD</span>.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        Actualmente, mi especialización se centra en la <strong class="text-cyan-600">Inteligencia Artificial aplicada</strong>, IaC con Terraform y la gestión de la observabilidad en entornos Cloud con Grafana, Prometheus y Loki. Busco siempre optimizar procesos e impulsar la innovación con soluciones de alto impacto.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Sección Trabajos Clave (Portfolio de Experiencia) -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold mb-12 text-center text-slate-800 border-b-4 border-cyan-500 inline-block pb-2">Trabajos Clave & Logros</h2>
+            <p class="text-center text-lg max-w-3xl mx-auto mb-16 text-gray-600">
+                Mi experiencia se centra en la transformación digital de productos SaaS, la arquitectura de sistemas complejos y la optimización de procesos de *delivery*.
+            </p>
+
+            <!-- Contenedor con elementos apilados (ya no es un grid 2x2) -->
+            <div class="space-y-8 max-w-4xl mx-auto">
+                
+                <!-- Tarjeta 1 (NUEVA): Desarrollo Profesional en Cloud e Inteligencia Artificial (sep 2024 - Actualidad) -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl border-t-4 border-cyan-500 hover:shadow-cyan-200/50 transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <!-- Icono de AI/Cloud -->
+                        <svg class="w-8 h-8 text-cyan-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                        <h3 class="text-xl font-bold text-slate-800">1. Desarrollo Profesional en Cloud e Inteligencia Artificial</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Fase de especialización activa centrada en <span class="font-bold text-cyan-700">Cloud Computing (AWS)</span> y la aplicación de <span class="font-bold text-cyan-700">Inteligencia Artificial Generativa</span>. Incluye la obtención de certificaciones clave y el desarrollo de proyectos avanzados de IaC (Terraform) y microservicios.
+                    </p>
+                    <span class="text-xs font-semibold text-gray-500">sep 2024 - Actualidad</span>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">AWS Cloud Practitioner</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Cloud Computing</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Amazon Web Services</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">IA Generativa</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Terraform</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">GitHub Actions</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Jenkins</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Grafana</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Prometheus</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Loki</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">CloudWatch</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Optimización DevOps y Reducción del Tiempo de Entrega (mar 2022 - ago 2024) -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl border-t-4 border-cyan-500 hover:shadow-cyan-200/50 transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <!-- Icono de Velocidad/Pipeline -->
+                        <svg class="w-8 h-8 text-cyan-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3 class="text-xl font-bold text-slate-800">2. Optimización DevOps y Reducción del Tiempo de Entrega</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Implementé pipelines CI/CD (GitLab/Bash) que lograron <span class="font-bold text-cyan-700">reducir los tiempos de entrega en un 70%</span>. Administración de entornos en <span class="font-semibold text-cyan-700">Docker Swarm</span> y monitorización activa con <span class="font-semibold text-cyan-700">Prometheus y Grafana</span>.
+                    </p>
+                    <span class="text-xs font-semibold text-gray-500">mar 2022 - ago 2024</span>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">CI/CD</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Observabilidad</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Docker</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Swarm</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Linux</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Maven</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Microservicios</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Spring Boot</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Java</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Flyway</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">MySQL</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">AWS EC2</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">AWS ELB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tarjeta 3: Modernización Arquitectónica: De Monolito a Microservicios (mar 2020 - ago 2022) -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl border-t-4 border-cyan-500 hover:shadow-cyan-200/50 transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <!-- Icono de Arquitectura/Estructura -->
+                        <svg class="w-8 h-8 text-cyan-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0l-4-4m5 0v4m5-4v4m7-4v4m-5-4l-4 4"></path></svg>
+                        <h3 class="text-xl font-bold text-slate-800">3. Modernización Arquitectónica: De Monolito a Microservicios</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Lideré la evolución de un monolito (Java J2EE/Spring) a una arquitectura de microservicios con <span class="font-semibold text-cyan-700">Spring Boot, Docker y RabbitMQ</span>, aplicando rigurosamente <span class="font-semibold text-cyan-700">principios SOLID</span> y patrones de arquitectura distribuida.
+                    </p>
+                    <span class="text-xs font-semibold text-gray-500">mar 2020 - ago 2022</span>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Java</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Rabbit MQ</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Spring Boot</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Docker</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Arquitectura Hexagonal</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Arquitectura MVC</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">APIs REST</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">SOLID</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">POO</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4: Liderazgo Técnico y Adopción de Metodología Scrum (ago 2018 - mar 2020) -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl border-t-4 border-cyan-500 hover:shadow-cyan-200/50 transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <!-- Icono de Liderazgo/Equipo -->
+                        <svg class="w-8 h-8 text-cyan-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20v-2a3 3 0 015.356-1.857M7 20h-5v-2a3 3 0 015.356-1.857M12 18v-2M15 9V6a3 3 0 10-6 0v3m6 0a2 2 0 10-4 0m4 0a2 2 0 11-4 0"></path></svg>
+                        <h3 class="text-xl font-bold text-slate-800">4. Liderazgo Técnico y Adopción de Metodología Scrum</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Diseño e implementación de procesos de desarrollo bajo <span class="font-semibold text-cyan-700">Scrum</span>, actuando como Scrum Master. Facilitación de la coordinación eficaz entre negocio y equipo técnico, con foco en la mejora continua y *release management*.
+                    </p>
+                    <span class="text-xs font-semibold text-gray-500">ago 2018 - mar 2020</span>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Scrum Master</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Gestión de equipos</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Agile</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Gestión de proyectos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 5: Definición y Construcción de Plataforma Empresarial (nov 2009 - ago 2018) -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl border-t-4 border-cyan-500 hover:shadow-cyan-200/50 transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <!-- Icono de Liderazgo Técnico / Engranaje -->
+                        <svg class="w-8 h-8 text-cyan-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37a1.724 1.724 0 002.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <h3 class="text-xl font-bold text-slate-800">5. Definición y Construcción de Plataforma Empresarial</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Participación clave en la definición, diseño técnico y arquitectura de una plataforma empresarial desde cero. Incluyó la gestión y mentoría de equipos junior, el análisis funcional y la integración con sistemas externos.
+                    </p>
+                    <span class="text-xs font-semibold text-gray-500">nov 2009 - ago 2018</span>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">JPA</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Hibernate</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Java</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">UML</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">REST</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">SOAP</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Spring</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Spring Boot</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">SOLID</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">JSF</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Formación</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Sección Proyectos Personales (Innovación) -->
+    <section id="proyectos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold mb-12 text-center text-slate-800 border-b-4 border-cyan-500 inline-block pb-2">Proyectos Personales | Cloud, DevOps e IA</h2>
+            <p class="text-center text-lg max-w-3xl mx-auto mb-16 text-gray-600">
+                Fase de especialización continua, aplicando las últimas tendencias en Cloud Computing, Infraestructura como Código y Arquitectura de Sistemas Avanzada.
+                Actualmente enfocado en <span class="font-semibold text-cyan-600">AWS</span> (Cloud Practitioner y AI Practitioner) y <span class="font-semibold text-cyan-600">Machine Learning/IA Generativa</span>.
+            </p>
+
+            <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-8">
+                
+                <!-- Proyecto 1: Arquitectura Hexagonal -->
+                <div class="border border-gray-200 rounded-xl p-6 shadow-md flex flex-col justify-between lg:col-span-1">
+                    <div>
+                        <h3 class="text-xl font-bold text-cyan-700 mb-3">1. Arquitectura Hexagonal (Ports & Adapters)</h3>
+                        <p class="text-sm text-gray-700 mb-4">
+                            Ejemplo completo de implementación de la <span class="font-bold text-cyan-700">Arquitectura Hexagonal</span> (Ports & Adapters) usando Spring Boot. Un enfoque riguroso en <span class="font-bold text-cyan-700">Principios SOLID</span> para desacoplamiento.
+                        </p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Java</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Spring Boot</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Arquitectura Hexagonal</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Principios SOLID</span>
+                        </div>
+                        <a href="https://github.com/jpmontes/hexagonal-architecture" target="_blank" class="text-sm text-cyan-600 hover:underline">Ver Repositorio →</a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2: Temporal.io y Saga Pattern -->
+                <div class="border border-gray-200 rounded-xl p-6 shadow-md flex flex-col justify-between lg:col-span-1">
+                    <div>
+                        <h3 class="text-xl font-bold text-cyan-700 mb-3">2. Orquestación de Microservicios con Temporal.io</h3>
+                        <p class="text-sm text-gray-700 mb-4">
+                            Sistema de reserva de viajes que utiliza <span class="font-bold text-cyan-700">Temporal.io</span> para la orquestación de Microservicios distribuidos, demostrando la aplicación del <span class="font-bold text-cyan-700">Patrón Saga</span> para la consistencia transaccional.
+                        </p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Temporal.io</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Saga Pattern</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Microservicios</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Java</span>
+                        </div>
+                        <a href="https://github.com/jpmontes/spring-temporal" target="_blank" class="text-sm text-cyan-600 hover:underline">Ver Repositorio →</a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3: CI/CD a Fargate -->
+                <div class="border border-gray-200 rounded-xl p-6 shadow-md flex flex-col justify-between lg:col-span-1">
+                    <div>
+                        <h3 class="text-xl font-bold text-cyan-700 mb-3">3. CI/CD Automatizado a AWS Fargate</h3>
+                        <p class="text-sm text-gray-700 mb-4">
+                            Microservicio con Java 21/Spring Boot 3 que ejemplifica un flujo <span class="font-bold text-cyan-700">CI/CD completo</span> usando <span class="font-bold text-cyan-700">GitHub Actions</span> para construir, publicar a Docker Hub y desplegar en <span class="font-bold text-cyan-700">AWS Fargate</span> (Serverless Container).
+                        </p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">CI/CD</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">AWS Fargate</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">GitHub Actions</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Docker</span>
+                        </div>
+                        <a href="https://github.com/jpmontes/sprint-cicd-demo-dockerhub-fargate" target="_blank" class="text-sm text-cyan-600 hover:underline">Ver Repositorio →</a>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 4: Infraestructura como Código (IaC) -->
+                <div class="border border-gray-200 rounded-xl p-6 shadow-md flex flex-col justify-between lg:col-span-1">
+                    <div>
+                        <h3 class="text-xl font-bold text-cyan-700 mb-3">4. Infraestructura como Código (IaC) con Terraform</h3>
+                        <p class="text-sm text-gray-700 mb-4">
+                            Demostración de <span class="font-bold text-cyan-700">Infraestructura como Código (IaC)</span> mediante el desarrollo de módulos de <span class="font-bold text-cyan-700">Terraform</span> para aprovisionar y gestionar recursos básicos en <span class="font-bold text-cyan-700">AWS</span>. Enfatiza la automatización y la inmutabilidad de la infraestructura.
+                        </p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Terraform</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">AWS</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">IaC (HCL)</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Automatización</span>
+                        </div>
+                        <a href="https://github.com/jpmontes/uso-terraform-con-aws" target="_blank" class="text-sm text-cyan-600 hover:underline">Ver Repositorio →</a>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 5: Observabilidad (Monitorización) -->
+                <div class="border border-gray-200 rounded-xl p-6 shadow-md flex flex-col justify-between lg:col-span-1">
+                    <div>
+                        <h3 class="text-xl font-bold text-cyan-700 mb-3">5. Integración de Observabilidad (Prometheus/Grafana)</h3>
+                        <p class="text-sm text-gray-700 mb-4">
+                            Proyecto que demuestra la integración de observabilidad en una aplicación Spring Boot. Utiliza la suite <span class="font-bold text-cyan-700">Prometheus</span>, <span class="font-bold text-cyan-700">Grafana</span> y <span class="font-bold text-cyan-700">Loki</span> para la visualización de métricas, logs y trazas, con potencial integración a CloudWatch.
+                        </p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Prometheus</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Grafana / Loki</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Observabilidad</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">CloudWatch</span>
+                        </div>
+                        <a href="https://github.com/jpmontes/spring-observabilidad" target="_blank" class="text-sm text-cyan-600 hover:underline">Ver Repositorio →</a>
+                    </div>
+                </div>
+
+                <!-- Nuevo Proyecto 6: Despliegue de la Web (AWS Amplify) -->
+                <div class="border border-gray-200 rounded-xl p-6 shadow-md flex flex-col justify-between lg:col-span-1 bg-cyan-50">
+                    <div>
+                        <h3 class="text-xl font-bold text-cyan-700 mb-3">6. Despliegue Automatizado del Portafolio</h3>
+                        <p class="text-sm text-gray-700 mb-4">
+                            Este sitio web es una demostración de <span class="font-bold text-cyan-700">Despliegue Continuo (CD) sin servidor</span>. Se aloja en <span class="font-bold text-cyan-700">AWS Amplify</span> y se actualiza automáticamente al detectar cualquier cambio en el repositorio de GitHub de origen, minimizando el tiempo de *delivery*.
+                        </p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex flex-wrap gap-2 text-xs font-medium mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">AWS Amplify</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Despliegue Continuo (CD)</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">GitHub</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Static Hosting</span>
+                        </div>
+                        <!-- Sin enlace, como se solicitó -->
+                        <span class="text-sm text-gray-500 font-medium">Fuente: Despliegue del propio sitio.</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA a GitHub -->
+            <div class="text-center mt-12">
+                <a href="https://github.com/jpmontes" target="_blank" class="inline-block py-3 px-8 text-lg font-bold rounded-full color-primary-dark text-white shadow-xl transition duration-300 hover:bg-slate-700">
+                    Ver Repositorios en GitHub →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. Sección Contacto y Footer -->
+    <footer id="contacto" class="color-primary-dark py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-300">
+            <h2 class="text-3xl font-extrabold text-white mb-6">¿Hablamos de tu próximo desafío?</h2>
+            
+            <div class="flex justify-center space-x-8 mb-6">
+                <!-- Enlace de Correo -->
+                <a href="mailto:jpmontesd@gmail.com" class="text-lg text-cyan-400 hover:text-white transition duration-200 font-medium flex items-center">
+                    <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"></path></svg>
+                    jpmontesd@gmail.com
+                </a>
+                <!-- Enlace a GitHub -->
+                <a href="https://github.com/jpmontes" target="_blank" class="text-lg text-cyan-400 hover:text-white transition duration-200 font-medium flex items-center">
+                    <svg class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.087-.744.084-.69.084-.69 1.205.086 1.838 1.237 1.838 1.237 1.07 1.835 2.795 1.305 3.49.998.107-.775.419-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.468-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.003.404 2.293-1.552 3.3-1.23 3.3-1.23.653 1.652.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.923.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 22.091 24 17.592 24 12 24 5.373 18.627 0 12 0z"/></svg>
+                    GitHub
+                </a>
+                <!-- Enlace a LinkedIn -->
+                <a href="https://www.linkedin.com/in/juan-pablo-montes-dominguez/" target="_blank" class="text-lg text-cyan-400 hover:text-white transition duration-200 font-medium flex items-center">                
+                    <svg class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.366-4-3.262-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    LinkedIn
+                </a>
+            </div>
+            <p class="text-sm mt-8">&copy; 2025 Juan Pablo Montes Dom&iacute;nguez | Software & Cloud Architect</p>
+        </div>
+    </footer>
+
+</body>
+</html>
